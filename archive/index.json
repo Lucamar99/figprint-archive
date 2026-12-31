@@ -1,0 +1,272 @@
+{
+  "generatedAt": "2026-12-31T14:10:48.579Z",
+  "count": 4,
+  "models": [
+    {
+      "character": "Emmet Brickowski",
+      "theme": "The LEGO Movie",
+      "year": 2014,
+      "setNumber": "70803",
+      "setName": "Cloud Cuckoo Palace",
+      "author": "LDraw.org contributors",
+      "license": "CC-BY-4.0",
+      "verification": "demo",
+      "demo": true,
+      "accent": "#d67923",
+      "createdAt": "2026-12-31",
+      "slug": "demo-emmet",
+      "title": "Emmet Brickowski — complete minifigure (demo record)",
+      "partType": "complete-minifigure",
+      "codes": {
+        "bricklink": null,
+        "rebrickable": null,
+        "ldraw": null
+      },
+      "description": "Demo record assembled by FigPrint Archive from official LDraw library parts — not a user upload. Emmet Brickowski from The LEGO Movie (set 70803 Cloud Cuckoo Palace): printed head 3626cp8j (BrickLink 3626pb1089), hair 15443, printed torso with arms and hands 76382p8i (BrickLink 973pb1561c01), printed hips and legs 73200bp8h (BrickLink 970c00pb0282). Part geometry by LDraw.org contributors Earnest J. Banbury, Chris Böhnke, John Troxler, Magnus Forsberg, Willy Tschager and Chris Dee, licensed CC BY 4.0 via LDraw.org. LEGO® is a trademark of the LEGO Group, which does not sponsor or endorse this archive.",
+      "components": [
+        {
+          "name": "Emmet printed head (3626cp8j)",
+          "partType": "head",
+          "codes": {
+            "ldraw": "3626cp8j",
+            "bricklink": "3626pb1089",
+            "rebrickable": "3626cpr1354"
+          },
+          "ref": "component:demo-emmet-head"
+        },
+        {
+          "name": "Emmet printed torso with arms and hands (76382p8i)",
+          "partType": "torso",
+          "codes": {
+            "ldraw": "76382p8i",
+            "bricklink": "973pb1561c01",
+            "rebrickable": "973c28h01pr2538"
+          },
+          "ref": "component:demo-emmet-torso"
+        },
+        {
+          "name": "Emmet printed hips and legs (73200bp8h)",
+          "partType": "legs",
+          "codes": {
+            "ldraw": "73200bp8h",
+            "bricklink": "970c00pb0282",
+            "rebrickable": "970c34pr0605"
+          },
+          "ref": "component:demo-emmet-legs"
+        },
+        {
+          "name": "Emmet hair (15443)",
+          "partType": "other-printed-part",
+          "codes": {
+            "ldraw": "15443",
+            "bricklink": "15443"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "demo-emmet.ldr",
+          "format": "ldr",
+          "sizeBytes": 324,
+          "sha256": "1831b5106431757db0c1267eacdd63dc972b756d73a7dc6b39540975daf413dc",
+          "role": "source"
+        },
+        {
+          "name": "preview.glb",
+          "format": "glb",
+          "sizeBytes": 420844,
+          "sha256": "585ba02e51c307e29c4d6154c75bb4721edd1fcae5b464349b699a887ea33016",
+          "role": "preview-derivative",
+          "derivedFrom": "demo-emmet.ldr",
+          "regenerable": true
+        },
+        {
+          "name": "preview.png",
+          "format": "png",
+          "sizeBytes": 301859,
+          "sha256": "15d0c357b8712a3f5989b82d8ef5d3776255183249f6a1622b286761313973bf",
+          "role": "preview-derivative",
+          "derivedFrom": "preview.glb",
+          "regenerable": true
+        }
+      ]
+    },
+    {
+      "character": "Emmet Brickowski",
+      "theme": "The LEGO Movie",
+      "year": 2014,
+      "setNumber": "70803",
+      "setName": "Cloud Cuckoo Palace",
+      "author": "LDraw.org contributors",
+      "license": "CC-BY-4.0",
+      "verification": "demo",
+      "demo": true,
+      "accent": "#d67923",
+      "createdAt": "2026-12-31",
+      "slug": "demo-emmet-head",
+      "title": "Emmet printed head 3626cp8j (demo record)",
+      "partType": "head",
+      "codes": {
+        "bricklink": "3626pb1089",
+        "rebrickable": "3626cpr1354",
+        "ldraw": "3626cp8j"
+      },
+      "description": "Demo record: Emmet's printed head, official LDraw part 3626cp8j (BrickLink 3626pb1089, Rebrickable 3626cpr1354), open smile with teeth on the front and a scared face on the back. Geometry by John Troxler [Gargan] via LDraw.org, CC BY 4.0. Not a user upload.",
+      "components": [
+        {
+          "name": "Emmet printed head (3626cp8j)",
+          "partType": "head",
+          "codes": {
+            "ldraw": "3626cp8j",
+            "bricklink": "3626pb1089"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "demo-emmet-head.ldr",
+          "format": "ldr",
+          "sizeBytes": 94,
+          "sha256": "58d171804b38edb8989ea58bec7e588cdf8f6fbaa1afd45ef9edf8f311bae6c8",
+          "role": "source"
+        },
+        {
+          "name": "preview.glb",
+          "format": "glb",
+          "sizeBytes": 72568,
+          "sha256": "fb3807e1a8c1889872ea960509527166746143bd0ef373b9d5729fba92627e1a",
+          "role": "preview-derivative",
+          "derivedFrom": "demo-emmet-head.ldr",
+          "regenerable": true
+        },
+        {
+          "name": "preview.png",
+          "format": "png",
+          "sizeBytes": 233337,
+          "sha256": "c1ceab5c6d1ad18a0ea2a9aca3da0bdc33c58d5ee889b1c47c99a07b5fdd474a",
+          "role": "preview-derivative",
+          "derivedFrom": "preview.glb",
+          "regenerable": true
+        }
+      ]
+    },
+    {
+      "character": "Emmet Brickowski",
+      "theme": "The LEGO Movie",
+      "year": 2014,
+      "setNumber": "70803",
+      "setName": "Cloud Cuckoo Palace",
+      "author": "LDraw.org contributors",
+      "license": "CC-BY-4.0",
+      "verification": "demo",
+      "demo": true,
+      "accent": "#d67923",
+      "createdAt": "2026-12-31",
+      "slug": "demo-emmet-legs",
+      "title": "Emmet printed hips and legs 73200bp8h (demo record)",
+      "partType": "legs",
+      "codes": {
+        "bricklink": "970c00pb0282",
+        "rebrickable": "970c34pr0605",
+        "ldraw": "73200bp8h"
+      },
+      "description": "Demo record: Emmet's printed hips and legs, official LDraw shortcut 73200bp8h (BrickLink 970c00pb0282, Rebrickable 970c34pr0605), belt, reflective stripes and 'EMMET' badge. Geometry by Willy Tschager [Holly-Wood] and Chris Dee [cwdee] via LDraw.org, CC BY 4.0. Not a user upload.",
+      "components": [
+        {
+          "name": "Emmet printed hips and legs (73200bp8h)",
+          "partType": "legs",
+          "codes": {
+            "ldraw": "73200bp8h",
+            "bricklink": "970c00pb0282"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "demo-emmet-legs.ldr",
+          "format": "ldr",
+          "sizeBytes": 104,
+          "sha256": "688aa8e57f7cefa465f9fd49e039c3f19d2d83ca62aa1d93890c86b56842b68b",
+          "role": "source"
+        },
+        {
+          "name": "preview.glb",
+          "format": "glb",
+          "sizeBytes": 128180,
+          "sha256": "6e8886b97ffcbd4c3def29bf38f89c045d5f45e28188cc937b139a646fa3985e",
+          "role": "preview-derivative",
+          "derivedFrom": "demo-emmet-legs.ldr",
+          "regenerable": true
+        },
+        {
+          "name": "preview.png",
+          "format": "png",
+          "sizeBytes": 251046,
+          "sha256": "70adb51843c3f2f1f21df2c367e7ea159635c961d4f0c7e70f5e4a31dffe9ef4",
+          "role": "preview-derivative",
+          "derivedFrom": "preview.glb",
+          "regenerable": true
+        }
+      ]
+    },
+    {
+      "character": "Emmet Brickowski",
+      "theme": "The LEGO Movie",
+      "year": 2014,
+      "setNumber": "70803",
+      "setName": "Cloud Cuckoo Palace",
+      "author": "LDraw.org contributors",
+      "license": "CC-BY-4.0",
+      "verification": "demo",
+      "demo": true,
+      "accent": "#d67923",
+      "createdAt": "2026-12-31",
+      "slug": "demo-emmet-torso",
+      "title": "Emmet printed torso 76382p8i (demo record)",
+      "partType": "torso",
+      "codes": {
+        "bricklink": "973pb1561c01",
+        "rebrickable": "973c28h01pr2538",
+        "ldraw": "76382p8i"
+      },
+      "description": "Demo record: Emmet's printed torso with blue arms and yellow hands, official LDraw shortcut 76382p8i (BrickLink 973pb1561c01, Rebrickable 973c28h01pr2538), construction safety vest with reflective stripes over a blue shirt. Torso print by Earnest J. Banbury [Banbury], assembly by Chris Böhnke [KnightOfTarenta], via LDraw.org, CC BY 4.0. Not a user upload.",
+      "components": [
+        {
+          "name": "Emmet printed torso with arms and hands (76382p8i)",
+          "partType": "torso",
+          "codes": {
+            "ldraw": "76382p8i",
+            "bricklink": "973pb1561c01"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "demo-emmet-torso.ldr",
+          "format": "ldr",
+          "sizeBytes": 115,
+          "sha256": "deff13f40e91a3745047c6fa3389b0416f2fdba1c7a66fe80ee795b31a256207",
+          "role": "source"
+        },
+        {
+          "name": "preview.glb",
+          "format": "glb",
+          "sizeBytes": 161976,
+          "sha256": "4cc9d12c0a9ec4159eabc5b80d01edabaa5a38e64ca995c720a0790c6a54386a",
+          "role": "preview-derivative",
+          "derivedFrom": "demo-emmet-torso.ldr",
+          "regenerable": true
+        },
+        {
+          "name": "preview.png",
+          "format": "png",
+          "sizeBytes": 309341,
+          "sha256": "15e579f0fa7dd2a5ec13314774f5520235c9276b5b1a80526d582cbae6de64bd",
+          "role": "preview-derivative",
+          "derivedFrom": "preview.glb",
+          "regenerable": true
+        }
+      ]
+    }
+  ]
+}
