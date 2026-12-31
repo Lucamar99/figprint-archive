@@ -1,0 +1,59 @@
+{
+  "character": "Emmet Brickowski",
+  "theme": "The LEGO Movie",
+  "year": 2014,
+  "setNumber": "70803",
+  "setName": "Cloud Cuckoo Palace",
+  "author": "LDraw.org contributors",
+  "license": "CC-BY-4.0",
+  "verification": "demo",
+  "demo": true,
+  "accent": "#d67923",
+  "createdAt": "2026-12-31",
+  "slug": "demo-emmet-torso",
+  "title": "Emmet printed torso 76382p8i (demo record)",
+  "partType": "torso",
+  "codes": {
+    "bricklink": "973pb1561c01",
+    "rebrickable": "973c28h01pr2538",
+    "ldraw": "76382p8i"
+  },
+  "description": "Demo record: Emmet's printed torso with blue arms and yellow hands, official LDraw shortcut 76382p8i (BrickLink 973pb1561c01, Rebrickable 973c28h01pr2538), construction safety vest with reflective stripes over a blue shirt. Torso print by Earnest J. Banbury [Banbury], assembly by Chris Böhnke [KnightOfTarenta], via LDraw.org, CC BY 4.0. Not a user upload.",
+  "components": [
+    {
+      "name": "Emmet printed torso with arms and hands (76382p8i)",
+      "partType": "torso",
+      "codes": {
+        "ldraw": "76382p8i",
+        "bricklink": "973pb1561c01"
+      }
+    }
+  ],
+  "files": [
+    {
+      "name": "demo-emmet-torso.ldr",
+      "format": "ldr",
+      "sizeBytes": 115,
+      "sha256": "deff13f40e91a3745047c6fa3389b0416f2fdba1c7a66fe80ee795b31a256207",
+      "role": "source"
+    },
+    {
+      "name": "preview.glb",
+      "format": "glb",
+      "sizeBytes": 161976,
+      "sha256": "4cc9d12c0a9ec4159eabc5b80d01edabaa5a38e64ca995c720a0790c6a54386a",
+      "role": "preview-derivative",
+      "derivedFrom": "demo-emmet-torso.ldr",
+      "regenerable": true
+    },
+    {
+      "name": "preview.png",
+      "format": "png",
+      "sizeBytes": 309341,
+      "sha256": "15e579f0fa7dd2a5ec13314774f5520235c9276b5b1a80526d582cbae6de64bd",
+      "role": "preview-derivative",
+      "derivedFrom": "preview.glb",
+      "regenerable": true
+    }
+  ]
+}
