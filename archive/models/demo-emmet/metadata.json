@@ -1,0 +1,89 @@
+{
+  "character": "Emmet Brickowski",
+  "theme": "The LEGO Movie",
+  "year": 2014,
+  "setNumber": "70803",
+  "setName": "Cloud Cuckoo Palace",
+  "author": "LDraw.org contributors",
+  "license": "CC-BY-4.0",
+  "verification": "demo",
+  "demo": true,
+  "accent": "#d67923",
+  "createdAt": "2026-12-31",
+  "slug": "demo-emmet",
+  "title": "Emmet Brickowski — complete minifigure (demo record)",
+  "partType": "complete-minifigure",
+  "codes": {
+    "bricklink": null,
+    "rebrickable": null,
+    "ldraw": null
+  },
+  "description": "Demo record assembled by FigPrint Archive from official LDraw library parts — not a user upload. Emmet Brickowski from The LEGO Movie (set 70803 Cloud Cuckoo Palace): printed head 3626cp8j (BrickLink 3626pb1089), hair 15443, printed torso with arms and hands 76382p8i (BrickLink 973pb1561c01), printed hips and legs 73200bp8h (BrickLink 970c00pb0282). Part geometry by LDraw.org contributors Earnest J. Banbury, Chris Böhnke, John Troxler, Magnus Forsberg, Willy Tschager and Chris Dee, licensed CC BY 4.0 via LDraw.org. LEGO® is a trademark of the LEGO Group, which does not sponsor or endorse this archive.",
+  "components": [
+    {
+      "name": "Emmet printed head (3626cp8j)",
+      "partType": "head",
+      "codes": {
+        "ldraw": "3626cp8j",
+        "bricklink": "3626pb1089",
+        "rebrickable": "3626cpr1354"
+      },
+      "ref": "component:demo-emmet-head"
+    },
+    {
+      "name": "Emmet printed torso with arms and hands (76382p8i)",
+      "partType": "torso",
+      "codes": {
+        "ldraw": "76382p8i",
+        "bricklink": "973pb1561c01",
+        "rebrickable": "973c28h01pr2538"
+      },
+      "ref": "component:demo-emmet-torso"
+    },
+    {
+      "name": "Emmet printed hips and legs (73200bp8h)",
+      "partType": "legs",
+      "codes": {
+        "ldraw": "73200bp8h",
+        "bricklink": "970c00pb0282",
+        "rebrickable": "970c34pr0605"
+      },
+      "ref": "component:demo-emmet-legs"
+    },
+    {
+      "name": "Emmet hair (15443)",
+      "partType": "other-printed-part",
+      "codes": {
+        "ldraw": "15443",
+        "bricklink": "15443"
+      }
+    }
+  ],
+  "files": [
+    {
+      "name": "demo-emmet.ldr",
+      "format": "ldr",
+      "sizeBytes": 324,
+      "sha256": "1831b5106431757db0c1267eacdd63dc972b756d73a7dc6b39540975daf413dc",
+      "role": "source"
+    },
+    {
+      "name": "preview.glb",
+      "format": "glb",
+      "sizeBytes": 420844,
+      "sha256": "585ba02e51c307e29c4d6154c75bb4721edd1fcae5b464349b699a887ea33016",
+      "role": "preview-derivative",
+      "derivedFrom": "demo-emmet.ldr",
+      "regenerable": true
+    },
+    {
+      "name": "preview.png",
+      "format": "png",
+      "sizeBytes": 301859,
+      "sha256": "15d0c357b8712a3f5989b82d8ef5d3776255183249f6a1622b286761313973bf",
+      "role": "preview-derivative",
+      "derivedFrom": "preview.glb",
+      "regenerable": true
+    }
+  ]
+}
