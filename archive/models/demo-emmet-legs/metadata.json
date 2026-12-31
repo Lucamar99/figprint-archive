@@ -1,0 +1,59 @@
+{
+  "character": "Emmet Brickowski",
+  "theme": "The LEGO Movie",
+  "year": 2014,
+  "setNumber": "70803",
+  "setName": "Cloud Cuckoo Palace",
+  "author": "LDraw.org contributors",
+  "license": "CC-BY-4.0",
+  "verification": "demo",
+  "demo": true,
+  "accent": "#d67923",
+  "createdAt": "2026-12-31",
+  "slug": "demo-emmet-legs",
+  "title": "Emmet printed hips and legs 73200bp8h (demo record)",
+  "partType": "legs",
+  "codes": {
+    "bricklink": "970c00pb0282",
+    "rebrickable": "970c34pr0605",
+    "ldraw": "73200bp8h"
+  },
+  "description": "Demo record: Emmet's printed hips and legs, official LDraw shortcut 73200bp8h (BrickLink 970c00pb0282, Rebrickable 970c34pr0605), belt, reflective stripes and 'EMMET' badge. Geometry by Willy Tschager [Holly-Wood] and Chris Dee [cwdee] via LDraw.org, CC BY 4.0. Not a user upload.",
+  "components": [
+    {
+      "name": "Emmet printed hips and legs (73200bp8h)",
+      "partType": "legs",
+      "codes": {
+        "ldraw": "73200bp8h",
+        "bricklink": "970c00pb0282"
+      }
+    }
+  ],
+  "files": [
+    {
+      "name": "demo-emmet-legs.ldr",
+      "format": "ldr",
+      "sizeBytes": 104,
+      "sha256": "688aa8e57f7cefa465f9fd49e039c3f19d2d83ca62aa1d93890c86b56842b68b",
+      "role": "source"
+    },
+    {
+      "name": "preview.glb",
+      "format": "glb",
+      "sizeBytes": 128180,
+      "sha256": "6e8886b97ffcbd4c3def29bf38f89c045d5f45e28188cc937b139a646fa3985e",
+      "role": "preview-derivative",
+      "derivedFrom": "demo-emmet-legs.ldr",
+      "regenerable": true
+    },
+    {
+      "name": "preview.png",
+      "format": "png",
+      "sizeBytes": 251046,
+      "sha256": "70adb51843c3f2f1f21df2c367e7ea159635c961d4f0c7e70f5e4a31dffe9ef4",
+      "role": "preview-derivative",
+      "derivedFrom": "preview.glb",
+      "regenerable": true
+    }
+  ]
+}
