@@ -1,0 +1,59 @@
+{
+  "character": "Emmet Brickowski",
+  "theme": "The LEGO Movie",
+  "year": 2014,
+  "setNumber": "70803",
+  "setName": "Cloud Cuckoo Palace",
+  "author": "LDraw.org contributors",
+  "license": "CC-BY-4.0",
+  "verification": "demo",
+  "demo": true,
+  "accent": "#d67923",
+  "createdAt": "2026-12-31",
+  "slug": "demo-emmet-head",
+  "title": "Emmet printed head 3626cp8j (demo record)",
+  "partType": "head",
+  "codes": {
+    "bricklink": "3626pb1089",
+    "rebrickable": "3626cpr1354",
+    "ldraw": "3626cp8j"
+  },
+  "description": "Demo record: Emmet's printed head, official LDraw part 3626cp8j (BrickLink 3626pb1089, Rebrickable 3626cpr1354), open smile with teeth on the front and a scared face on the back. Geometry by John Troxler [Gargan] via LDraw.org, CC BY 4.0. Not a user upload.",
+  "components": [
+    {
+      "name": "Emmet printed head (3626cp8j)",
+      "partType": "head",
+      "codes": {
+        "ldraw": "3626cp8j",
+        "bricklink": "3626pb1089"
+      }
+    }
+  ],
+  "files": [
+    {
+      "name": "demo-emmet-head.ldr",
+      "format": "ldr",
+      "sizeBytes": 94,
+      "sha256": "58d171804b38edb8989ea58bec7e588cdf8f6fbaa1afd45ef9edf8f311bae6c8",
+      "role": "source"
+    },
+    {
+      "name": "preview.glb",
+      "format": "glb",
+      "sizeBytes": 72568,
+      "sha256": "fb3807e1a8c1889872ea960509527166746143bd0ef373b9d5729fba92627e1a",
+      "role": "preview-derivative",
+      "derivedFrom": "demo-emmet-head.ldr",
+      "regenerable": true
+    },
+    {
+      "name": "preview.png",
+      "format": "png",
+      "sizeBytes": 233337,
+      "sha256": "c1ceab5c6d1ad18a0ea2a9aca3da0bdc33c58d5ee889b1c47c99a07b5fdd474a",
+      "role": "preview-derivative",
+      "derivedFrom": "preview.glb",
+      "regenerable": true
+    }
+  ]
+}
